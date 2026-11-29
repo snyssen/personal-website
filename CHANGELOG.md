@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.12.7](https://github.com/snyssen/personal-website/compare/v2.12.6...v2.12.7) (2026-11-29)
+
+
+### Bug Fixes
+
+* **deps:** ensure renovate can update lockfile ([bde4af6](https://github.com/snyssen/personal-website/commit/bde4af6e0fae4654abb85771d4d17f4467c5bd89))
+* **deps:** update all non-major dependencies ([#491](https://github.com/snyssen/personal-website/issues/491)) ([631ff28](https://github.com/snyssen/personal-website/commit/631ff2844b31ef3a4a3f5e91f982a7b18d77c74f))
+* **deps:** update all non-major dependencies ([#493](https://github.com/snyssen/personal-website/issues/493)) ([a859926](https://github.com/snyssen/personal-website/commit/a859926347d3a174455acaaffafed3a194f6a579))
+* **deps:** update dependency @astrojs/mdx to v8 ([#482](https://github.com/snyssen/personal-website/issues/482)) ([a71de22](https://github.com/snyssen/personal-website/commit/a71de22cc72eac754ce4ef0e10f4a4ee8c4a69e5))
+* **deps:** update dependency preact to v11 ([#487](https://github.com/snyssen/personal-website/issues/487)) ([49d9d2c](https://github.com/snyssen/personal-website/commit/49d9d2c5470d0ad472eb73b7cec1c79770afa9d8))
+
 ## [2.12.6](https://github.com/snyssen/personal-website/compare/v2.12.5...v2.12.6) (2026-10-28)
 
 
