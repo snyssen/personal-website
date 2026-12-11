@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.12.8](https://github.com/snyssen/personal-website/compare/v2.12.7...v2.12.8) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([#499](https://github.com/snyssen/personal-website/issues/499)) ([e6da534](https://github.com/snyssen/personal-website/commit/e6da5348ce48c7d2718e418da3b5cc3350a4640a))
+* **deps:** update dependency preact to v11.3.0 ([#500](https://github.com/snyssen/personal-website/issues/500)) ([4d84ff8](https://github.com/snyssen/personal-website/commit/4d84ff8ad41920fc2b38f9b23f67fbf687718023))
+* **deps:** update dependency sharp to v0.35.6 ([#496](https://github.com/snyssen/personal-website/issues/496)) ([d2d9e72](https://github.com/snyssen/personal-website/commit/d2d9e720fee5fafd0284852403dc4b7254eafa7c))
+
 ## [2.12.7](https://github.com/snyssen/personal-website/compare/v2.12.6...v2.12.7) (2026-11-29)
 
 
