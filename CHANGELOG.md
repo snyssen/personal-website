@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.12.10](https://github.com/snyssen/personal-website/compare/v2.12.9...v2.12.10) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([#508](https://github.com/snyssen/personal-website/issues/508)) ([1f772c8](https://github.com/snyssen/personal-website/commit/1f772c82cb62322bc470c1bb44c5a47a9fdc3eb4))
+
 ## [2.12.9](https://github.com/snyssen/personal-website/compare/v2.12.8...v2.12.9) (2026-12-22)
 
 

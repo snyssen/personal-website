@@ -1,7 +1,7 @@
 {
   "name": "personal-website",
   "type": "module",
-  "version": "2.12.9",
+  "version": "2.12.10",
   "private": true,
   "scripts": {
     "dev": "astro dev",
